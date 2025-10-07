@@ -25,7 +25,7 @@ A high-precision, secure OCR solution optimized for **Mac Mini** and Apple Silic
 ### Quick Setup (Recommended)
 ```bash
 # Clone or download this project
-git clone <repository-url>
+git clone https://github.com/fvalenzuelag/ocr_pdf_processor_applevision.git
 cd ocr_pdf_processor_applevision
 
 # Run automated setup
@@ -35,7 +35,7 @@ cd ocr_pdf_processor_applevision
 ### Secure Setup (Enhanced Security)
 ```bash
 # Clone or download this project
-git clone <repository-url>
+git clone https://github.com/fvalenzuelag/ocr_pdf_processor_applevision.git
 cd ocr_pdf_processor_applevision
 
 # Run secure setup with additional security checks

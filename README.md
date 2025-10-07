@@ -26,7 +26,7 @@ A high-precision, secure OCR solution optimized for **Mac Mini** and Apple Silic
 ```bash
 # Clone or download this project
 git clone <repository-url>
-cd cap-legal-ocr
+cd ocr_pdf_processor_applevision
 
 # Run automated setup
 ./setup.sh
@@ -36,7 +36,7 @@ cd cap-legal-ocr
 ```bash
 # Clone or download this project
 git clone <repository-url>
-cd cap-legal-ocr
+cd ocr_pdf_processor_applevision
 
 # Run secure setup with additional security checks
 ./setup_secure.sh
@@ -182,7 +182,7 @@ python encryption_utils.py secure-encrypt document.txt encrypted.bin --password 
 ## Project Structure
 
 ```
-cap-legal-ocr/
+ocr_pdf_processor_applevision/
 ├── ocr_processor.py          # Main OCR processing script
 ├── batch_processor.py        # Batch processing for multiple PDFs
 ├── image_preprocessor.py    # Image enhancement utilities
